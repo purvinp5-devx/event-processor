@@ -1,0 +1,13 @@
+{
+  "event_id": "f3a92e12-9c41-4d08-9b6a-12c3a8b7e002",
+  "event_type": "transaction.declined",
+  "client_id": "client-002",
+  "destination": "webhook://client-002/payments",
+  "occurred_at": "2026-05-08T10:32:11Z",
+  "payload": {
+    "transaction_id": "txn-1002",
+    "reason": "insufficient_funds",
+    "amount": 120.00,
+    "currency": "BRL"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "event_id": "2c10b9d4-7e21-4d3a-9f02-aa55cc11ee22",
+  "event_type": "monitoring.alert",
+  "client_id": "client-003",
+  "destination": "webhook://client-003/alerts",
+  "occurred_at": "2026-05-08T10:33:42Z",
+  "payload": {
+    "severity": "warning",
+    "message": "p95 latency above 500ms for 5m",
+    "source": "api-gateway"
+  }
+}

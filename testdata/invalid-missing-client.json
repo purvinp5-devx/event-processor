@@ -1,0 +1,11 @@
+{
+  "event_id": "7d3a4f10-1234-4def-9c01-aaabbbccc001",
+  "event_type": "transaction.approved",
+  "destination": "webhook://client-001/payments",
+  "occurred_at": "2026-05-08T10:35:00Z",
+  "payload": {
+    "transaction_id": "txn-1003",
+    "amount": 12.50,
+    "currency": "USD"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "transaction.declined",
+  "type": "object",
+  "required": ["event_id", "event_type", "client_id", "destination", "occurred_at", "payload"],
+  "properties": {
+    "event_id": { "type": "string", "format": "uuid" },
+    "event_type": { "const": "transaction.declined" },
+    "client_id": { "type": "string", "minLength": 1 },
+    "destination": { "type": "string", "minLength": 1 },
+    "occurred_at": { "type": "string", "format": "date-time" },
+    "payload": {
+      "type": "object",
+      "required": ["transaction_id", "reason"],
+      "properties": {
+        "transaction_id": { "type": "string", "minLength": 1 },
+        "reason": { "type": "string", "minLength": 1 },
+        "amount": { "type": "number" },
+        "currency": { "type": "string", "minLength": 3, "maxLength": 3 }
+      },
+      "additionalProperties": true
+    }
+  },
+  "additionalProperties": false
+}
